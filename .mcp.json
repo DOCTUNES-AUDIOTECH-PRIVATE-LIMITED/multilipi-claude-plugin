@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "multilipi": {
+      "type": "http",
+      "url": "https://dashboard-mcp.multilipi.com/mcp"
+    }
+  }
+}

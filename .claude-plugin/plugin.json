@@ -1,0 +1,31 @@
+{
+  "name": "multilipi",
+  "version": "1.0.0",
+  "description": "Connect your MultiLipi dashboard to Claude to manage website translation projects, configure target languages, protect brand vocabulary with custom glossary rules, exclude sensitive URLs, monitor real-time word credit consumption, and inspect multilingual SEO & GEO analytics.",
+  "author": {
+    "name": "MultiLipi",
+    "email": "support@multilipi.com",
+    "url": "https://multilipi.com"
+  },
+  "homepage": "https://multilipi.com",
+  "repository": "https://github.com/DOCTUNES-AUDIOTECH-PRIVATE-LIMITED",
+  "license": "Proprietary",
+  "icon": "./assets/icon.png",
+  "privacyPolicy": "https://multilipi.com/privacy_policy",
+  "keywords": [
+    "translation",
+    "website-translation",
+    "multilingual-seo",
+    "translate-website",
+    "localization",
+    "geo",
+    "generative-engine-optimization",
+    "international-seo",
+    "ai-translation",
+    "subdomain-translation",
+    "shopify-translation",
+    "wordpress-translation",
+    "glossary",
+    "automated-translation"
+  ]
+}
