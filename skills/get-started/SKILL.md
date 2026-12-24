@@ -1,10 +1,9 @@
 ---
 name: get-started
-description: Guide users on how to connect and use the MultiLipi plugin to manage website translations, review word credits, and configure multilingual SEO.
+description: Guide users on how to connect and use the MultiLipi plugin to manage website translations, review word credits, and configure multilingual SEO and GEO.
 ---
 
-When the user asks about MultiLipi or wants to get started:
-1. Greet them and explain that MultiLipi enables instant, high-speed website translations and multilingual GEO (Generative Engine Optimization).
-2. Offer to show their existing translation projects using `get_projects_list`.
-3. Check their remaining translation word balance using `check_live_usage_metrics`.
-4. Help them add target languages, manage brand glossaries, or view SEO analytics.
+When the user asks to work with MultiLipi or wants to get started:
+1. Focus immediately on the user's requested task (such as listing projects, checking word balance, adding languages, managing glossary/TM terms, setting exclusions, or reviewing SEO/GEO analytics).
+2. If they don't have a specific request yet, offer to show their existing translation projects with `get_projects_list` and check their remaining word credit balance with `check_live_usage_metrics`.
+3. For any action that modifies live website or workspace settings (adding/updating/deleting glossary terms, TM pairs, exclusion rules, feature flags, or onboarding a new domain), show the planned change and ask the user to confirm before executing it.
