@@ -33,7 +33,7 @@ You need a MultiLipi account on a plan that includes the MCP Server feature (Bus
 
 ## Set up
 
-1. Add the **MultiLipi** plugin to Claude from the plugin directory.
+1. Add the **MultiLipi** plugin to Claude from the [Claude plugin directory](https://claude.ai/customize/plugins/id/be78e4b5-8172-4158-a035-3cebf2e6d7ff%40anthropic-plugin-directory).
 2. When Claude asks you to connect MultiLipi, sign in at [dashboard.multilipi.com](https://dashboard.multilipi.com) in your browser.
 3. Review the access requested and approve it. There is no API key to create or paste.
 4. Return to Claude and ask: `"Show my MultiLipi projects."`
@@ -64,8 +64,18 @@ Do not include passwords, payment details, or other sensitive data in your reque
 - **An action is refused:** Check that your plan includes the feature and that you approved the access it needs.
 - **You used the older `npx` setup:** Remove it. It has been replaced by the hosted connection in this plugin.
 
+## Official listings and MCP clients
+
+- **Claude Plugin Directory:** [MultiLipi on Claude](https://claude.ai/customize/plugins/id/be78e4b5-8172-4158-a035-3cebf2e6d7ff%40anthropic-plugin-directory)
+- **ChatGPT Plugin Directory:** [MultiLipi on ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ac4b6e830e48191b46a79073430c55c)
+- **Hosted remote MCP endpoint:** `https://dashboard-mcp.multilipi.com/mcp`
+  - **Transport:** Streamable HTTP
+  - **Auth:** OAuth 2.1 with PKCE (RFC 9728 protected resource metadata is published at `https://dashboard-mcp.multilipi.com/.well-known/oauth-protected-resource`)
+  - **Manual setup for MCP clients:** Configure the endpoint URL above as an HTTP MCP server (`type: "http"`) and complete the browser OAuth sign-in flow at `https://dashboard.multilipi.com`.
+
 ## Help and resources
 
+- **Free Tools Suite:** [multilipi.com/tools](https://multilipi.com/tools) (10+ free SEO, Schema, AI/GEO, and localization utilities, including SEO Analyzer, Hreflang Checker, Schema Generator, Schema.org Checker, `llms.txt` Generator, Robots.txt Validator, Canonical Tag Checker, Sitemap Validator, and Word Count)
 - **Support:** [multilipi.com/contact-us](https://multilipi.com/contact-us) or email `support@multilipi.com`
 - **Website:** [multilipi.com](https://multilipi.com)
 - **Privacy Policy:** [multilipi.com/privacy_policy](https://www.multilipi.com/privacy_policy)
